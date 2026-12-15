@@ -5,8 +5,8 @@ scipy==1.10.1
 matplotlib==3.7.1
 scikit-learn>=0.22.2,<1.2.0
 six==1.16.0
-Pillow==9.4.0
-tqdm==4.65.0
+Pillow==13.0.0
+tqdm==4.66.3
 statsmodels==0.13.5
 pydub==0.25.1
 resampy==0.4.2
@@ -21,8 +21,8 @@ h5py==3.8.0
 
 # frameworks
 
-tensorflow==2.10.1
-keras==2.10.0
+tensorflow==2.12.1
+keras==3.15.0
 tensorflow-addons>=0.13.0
 
 # using mxnet-native for reproducible test results on CI machines without Intel Architecture Processors, but mxnet is fully supported by ART
@@ -30,18 +30,18 @@ mxnet-native==1.8.0.post0
 
 # PyTorch
 --find-links https://download.pytorch.org/whl/cpu/torch_stable.html
-torch==1.13.1
+torch==2.13.0
 torchaudio==0.13.1+cpu
 torchvision==0.14.1+cpu
 
 catboost==1.1.1
 GPy==1.10.0
-lightgbm==3.3.5
+lightgbm==4.6.0
 xgboost==1.7.4
 
 kornia~=0.6.10
 tensorboardX==2.6
-lief==0.12.3
+lief==0.17.2
 jax[cpu]==0.4.6
 
 # Lingvo ASR dependencies
